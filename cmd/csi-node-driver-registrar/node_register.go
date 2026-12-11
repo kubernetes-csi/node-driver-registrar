@@ -30,7 +30,7 @@ import (
 	"google.golang.org/grpc"
 
 	"github.com/kubernetes-csi/csi-lib-utils/connection"
-	"github.com/kubernetes-csi/node-driver-registrar/pkg/util"
+	"github.com/kubernetes-csi/node-driver-registrar/v2/pkg/util"
 	"k8s.io/klog/v2"
 	registerapi "k8s.io/kubelet/pkg/apis/pluginregistration/v1"
 )
