@@ -1,4 +1,4 @@
-module github.com/kubernetes-csi/node-driver-registrar
+module github.com/kubernetes-csi/node-driver-registrar/v2
 
 go 1.26.0
 
